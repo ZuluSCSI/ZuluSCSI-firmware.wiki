@@ -60,11 +60,11 @@ Upon initialization, the firmware searches for files on a FAT32 or exFAT-formatt
 
 All ZuluSCSI configuration is done via an optional, text-based "ini" configuration file, and therefore, there's no graphical configuration utility, such as there is with SCSI2SD (scsi2sd-util and scsi2sd-util6)
 
-If present, the ZuluSCSI fimrware will parse the contents of 'ZuluSCSI.ini' file during initialization, and will log information about detected and configured files to 'azullog.txt'
+If present, the ZuluSCSI fimrware will parse the contents of 'zuluscsi.ini' file during initialization, and will log information about detected and configured files to 'zululog.txt'
 
 ### <a id="firmware-update"></a> ZuluSCSI Firmware Update process
 
-The ZuluSCSI firmware update process is as simple as placing a firmware file in the root directory of an SD card, and then turning on/applying power to the ZuluSCSI. The custom bootloader will look for an "ZuluSCSI.bin" firmware file, and, if present, it will self update on power-up, which takes approximately two seconds. During the update, the LED will flash rapidly, then remove the firmware update file from the SD card, and finally reboots, to execute the new firmware.
+The ZuluSCSI firmware update process is as simple as placing a firmware file in the root directory of an SD card, and then turning on/applying power to the ZuluSCSI. The custom bootloader will look for an "zuluSCSIxxx.bin" firmware file, and, if present, it will self update on power-up, which takes approximately two seconds. During the update, the LED will flash rapidly, then remove the firmware update file from the SD card, and finally reboots, to execute the new firmware.
 
 ### <a id="dip-switches"></a> ZuluSCSI DIP switch settings
 
@@ -81,7 +81,7 @@ It also reports following status conditions:
 - 5 fast blinks: SD card not detected
 - Continuous morse pattern: firmware crashed, morse code indicates crash location
 
-If a crash occurrs, the firmware will also attempt to save information to a separate `azulerr.txt` log file, on the root of the SD card.
+If a crash occurrs, the firmware will also attempt to save information to a separate `zuluerr.txt` log file, on the root of the SD card.
 
 If you apply power to ZuluSCSI and there's no LED activity, double-check that the 'BOOT' DIP switch is in the OFF position. If it is enabled, the built-in DFU bootloader will load from ROM, and firmware in the flash area of the microcontroller will not be executed.
 
