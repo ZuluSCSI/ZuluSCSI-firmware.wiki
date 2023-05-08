@@ -139,8 +139,6 @@ Always power down your vintage device. Connect the ZuluSCSI to the device's 50-p
 
 Power on your vintage device and start using your ZuluSCSI!
 
-[//]: # For more information about transferring files to and from the SD card, or using pre-configured SD cards, read the [transferring data](#using-transferring) section.
-
 ### <a id="using-scsi"></a> Understanding SCSI
 
 The original SCSI standard allows a maximum of 7 devices to be connected to the host. Strictly speaking there is allowance for 8, but the host counts as one device, leaving only 7 IDs available.
