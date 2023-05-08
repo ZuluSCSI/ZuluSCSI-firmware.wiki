@@ -1,6 +1,6 @@
 The ZuluSCSI initiator mode is specific to the full-size RP2040-based ZuluSCSI boards, and enables RP2040-based ZuluSCSI boards to initiate SCSI transfers from SCSI devices such as hard drives. In order to enable initiator mode, the DIP switch labeled INITIATOR must be switched to the ON position. The current implementation allows you to image the contents of any hard drive it finds on the bus, to a file on an SD card. 
 
-As of firmware version 1.0.9, the initiator mode support is considered BETA quality. It works in our testing, but drives with unreadable sectors or other defects may result in incomplete or corrupt image dumps. Always make sure the SD card you're using has enough free capacity to fit the capacity of the hard drive you're dumping.
+As of firmware version 2023.5.4, the initiator mode support is considered production quality. Always make sure the SD card you're using has enough free capacity to fit the capacity of the hard drive you're dumping. If the drive you're dumping is larger than 4GB, you _must_ use an exFAT-formatted SD card, as FAT32's maximum file size is 4GB.
 
 Here's example output from zululog.txt, after a successful HDD read/dump:
 ```
