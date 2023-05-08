@@ -54,7 +54,7 @@ In response to ongoing global electronics component shortages, ZuluSCSI developm
 | Hardware Version/Edition                                 | RP2040    |V1.0       | V1.1      | V1.1 Laptop & RP2040 Laptop | V1.0 Mini & RP2040 Mini (DB25) | RP2040 Compact | RP2040 Compact Homebrew |
 | ------------------------------------------------------------ | --------- | --------- | --------- | -------------- |-------------------------|-------------------------|-------------------------|
 | DIP-switch/jumper-configurable SCSI termination              | Yes       | Yes       | Yes       | Yes            | Always On      | Yes            | Yes            |
-| LED pin header location for _optional_ external LED pin header | Yes     | Yes       | Yes       | Yes            | No             | Yes            ||Yes            |
+| LED pin header location for _optional_ external LED pin header | Yes     | Yes       | Yes       | Yes            | No             | Yes            |Yes            |
 | SD Card Type                                                 | Full Size | Full Size | Full Size | MicroSD        | MicroSD        | MicroSD        | MicroSD        |
 | Initiator Mode                                               | Yes     | Not supported | Not supported | Not supported | Not supported  | Not supported | Yes        |
 
