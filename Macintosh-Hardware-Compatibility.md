@@ -14,10 +14,10 @@ On all other Macintosh computers, you should set the following in your zuluscsi.
 System=Mac
 ```
 
-The following historical Technical Advisory from Apple 
+The following historical Technical Advisory from Apple explains the throughput capabilities of the SCSI controller in each Macintosh computer that supports SCSI: https://support.apple.com/kb/TA29470?locale=en_US
 
-https://support.apple.com/kb/TA29470?locale=en_US
 
+It's reproduced here for completeness:
 ```MACINTOSH MODEL            SCSI CHIP            MAX DTR *      NOTES
 ---------------            ---------            ---------      -----
 Macintosh 128K             none                 0
