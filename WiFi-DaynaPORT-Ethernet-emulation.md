@@ -1,6 +1,8 @@
+# ZuluSCSI Pico Wi-Fi Setup
+
 A ZuluSCSI Pico, paired with a Pico W is required to utilize SCSI Ethernet emulation. 
 
-To enable a DaynaPORT SCSI Ethernet device, create an empty file named "NEx.img", where `x` is the desired SCSI ID.  
+To enable a DaynaPORT SCSI Ethernet device, create an empty file on your SD card named "NEx.img", where `x` is the desired SCSI ID.  
 
 The Wi-Fi SSID and passphrase should be defined in your zuluscsi.ini file, using the following syntax:
 ``` 
