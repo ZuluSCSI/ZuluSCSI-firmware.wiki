@@ -8,6 +8,11 @@
 
 OpenTransport is recommended for machines running System 7.1 and later, OpenTransport requires a 68030 or greater (including PowerPC) CPU, as well as 5MB of RAM, minimum. If your machine is not equipped with the above prerequisites, you must use MacTCP, which does not support DHCP.
 
+
+## Expected Performance
+
+TCP throughput in a best-case scenario, with a relatively fast machine, can read ~120 kilobytes/sec, but on slower machines, you should expect to see much lower throughputs, usually less than dial-up speed (40-50 kilobytes/sec)
+
 ### Configuration
 
 To enable a DaynaPORT SCSI Ethernet device, create an empty file on your SD card named "NEx.img", where `x` is the desired SCSI ID.  
