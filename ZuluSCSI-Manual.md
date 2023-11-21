@@ -117,7 +117,7 @@ No LED activity: verify the 'BOOT' configuration switch is OFF.
 
 ### <a id="using-quickstart"></a> Quickstart guide
 
-These steps get your ZuluSCSI up and running quickly, emulatiing a single SCSI hard drive.
+These steps get your ZuluSCSI up and running quickly, emulating a single SCSI hard drive.
 
 Create or copy a single (or up to six), valid disk image file to the root directory of an MBR/DOS-partitioned FAT32 or exFAT-formatted SD card of any capacity. Name the image "HDx.img" or "HDx.hda", where 'x' is a unique SCSI ID, between 0 and 6 (ID 7 is often the controller's ID).
 
