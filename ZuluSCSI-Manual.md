@@ -197,7 +197,7 @@ All versions of ZuluSCSI have a Micro-USB Type-B port. This can be used to suppl
 
 In addition, the USB port can be used as an alternate method to flash the ZuluSCSI with updated firmware. See the [firmware repository](https://github.com/ZuluSCSI/ZuluSCSI-firmware) for details.
 
-Other than power and firmware updates, no additional functionality is currently provided through the USB port. It would be technically feasible to implement support for USB Mass Storage, but the ZuluSCSI is limited to USB “Full Speed”, and most modern machines would be better served by a High Speed or Super Speed card reader.
+In addition to power and firmware updates, ZuluSCSI RP2040 has support for USB serial emulation, allowing you to view the output of the zululog file in real time. This is particuarly useful in initiator mode, as it allows you to view the status and progress of a drive imaging operation.
 
 ### <a id="connectors-led-header"></a> LED Header
 
