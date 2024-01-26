@@ -6,8 +6,7 @@
 
   * [Overview](#introduction-overview)
   * [ZuluSCSI History](#introduction-history)
-  * [ZuluSCSI Models](#introduction-models)
-  * [Features](#introduction-features)
+  * [ZuluSCSI Models & Features](#introduction-models)
 
 * [Using ZuluSCSI](#using-the-ZuluSCSI)
 
