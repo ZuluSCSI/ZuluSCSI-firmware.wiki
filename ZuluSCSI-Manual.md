@@ -45,9 +45,10 @@ In response to ongoing global electronics component shortages, ZuluSCSI developm
 | ZuluSCSI RP2040 Mini       | External DB25M-based device in a plastic case, with permanently enabled termination.  Uses a microSD card for storage.  |
 | ZuluSCSI RP2040 Compact    | A half-sized ZuluSCSI, with permanently enabled termination.  Uses a microSD card socket for storage.  |
 | ZuluSCSI RP2040 Compact Homebrew | A kit-based half-sized ZuluSCSI, with jumper-configurable termination.  Uses a microSD card socket for storage.  |
+| ZuluSCSI RP2040 2.5" Laptop/PowerBook | A variation of the ZuluSCSI Mini for Apple Macintosh PowerBook laptops. It has a 50 pin internal connector, fixed, permanently enabled SCSI termination, and uses a microSD card for storage. |
 | ZuluSCSI Mini V1.0         | External DB25M-based device in a plastic case, with permanently enabled termination.  Uses a microSD card for storage.  |
-| ZuluSCSI v1.1              | A full-sized ZuluSCSI with a 50 pin internal SCSI connector and switch-controlled termination |
-| ZuluSCSI V1.1 2.5" Laptop/PowerBook | A variation of the ZuluSCSI Mini for Apple Macintosh PowerBook laptops. It has a 50 pin internal connector, fixed, permanently enabled SCSI termination, and uses a microSD card for storage. |
+| ZuluSCSI v1.1 (retired)    | A full-sized ZuluSCSI with a 50 pin internal SCSI connector and switch-controlled termination |
+| ZuluSCSI v1.2              | A full-sized ZuluSCSI with a 50 pin internal SCSI connector and switch-controlled termination. By default, it exposes the entire SD card as a single block device.| 
 
 ### <a id="introduction-features"></a> Features
 
