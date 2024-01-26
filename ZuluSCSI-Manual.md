@@ -39,26 +39,16 @@ In response to ongoing global electronics component shortages, ZuluSCSI developm
 
 ### <a id="introduction-models"></a> ZuluSCSI Models
 
-| Device version             | Description                                                  |
-| :------------------------- | :----------------------------------------------------------- |
-| ZuluSCSI RP2040            | A full-sized ZuluSCSI with a 50 pin internal SCSI connector and switch-controlled termination. based on the RP2040 microcontroller. |
-| ZuluSCSI RP2040 Mini       | External DB25M-based device in a plastic case, with permanently enabled termination.  Uses a microSD card for storage.  |
-| ZuluSCSI RP2040 Compact    | A half-sized ZuluSCSI, with permanently enabled termination.  Uses a microSD card socket for storage.  |
-| ZuluSCSI RP2040 Compact Homebrew | A kit-based half-sized ZuluSCSI, with jumper-configurable termination.  Uses a microSD card socket for storage.  |
-| ZuluSCSI RP2040 2.5" Laptop/PowerBook | A variation of the ZuluSCSI Mini for Apple Macintosh PowerBook laptops. It has a 50 pin internal connector, fixed, permanently enabled SCSI termination, and uses a microSD card for storage. |
-| ZuluSCSI Mini V1.0         | External DB25M-based device in a plastic case, with permanently enabled termination.  Uses a microSD card for storage.  |
-| ZuluSCSI v1.1 (retired)    | A full-sized ZuluSCSI with a 50 pin internal SCSI connector and switch-controlled termination |
-| ZuluSCSI v1.2              | A full-sized ZuluSCSI with a 50 pin internal SCSI connector and switch-controlled termination. By default, it exposes the entire SD card as a single block device.| 
-
-### <a id="introduction-features"></a> Features
-
-| Hardware Version/Edition                                 | RP2040    |V1.0       | V1.1      | V1.1 Laptop & RP2040 Laptop | V1.0 Mini & RP2040 Mini (DB25) | RP2040 Compact | RP2040 Compact Homebrew |
-| ------------------------------------------------------------ | --------- | --------- | --------- | -------------- |-------------------------|-------------------------|-------------------------|
-| DIP-switch/jumper-configurable SCSI termination              | Yes       | Yes       | Yes       | Yes            | Always On      | Yes            | Yes            |
-| LED pin header location for _optional_ external LED pin header | Yes     | Yes       | Yes       | Yes            | No             | Yes            |Yes            |
-| SD Card Type                                                 | Full Size | Full Size | Full Size | MicroSD        | MicroSD        | MicroSD        | MicroSD        |
-| Initiator Mode                                               | Yes     | Not supported | Not supported | Not supported | Not supported  | Not supported | Yes        |
-
+| **Device Version**                           | **Connector type**      | **SCSI Termination** | **SD card type** | ** SCSI Initiator Mode** | **Other Details**                                        |
+|----------------------------------------------|-------------------------|----------------------|------------------|--------------------|----------------------------------------------------------|
+| **ZuluSCSI RP2040**                          | 50 pin IDC ribbon       | DIP switch on/off    | Fulll Size SD    | Yes                | Optional DB25 footprint                                  |
+| **ZuluSCSI RP2040 Mini**                     | DB25M                   | Aways on             | microSD          | No                 | ABS Plastic Enclosure                                    |
+| **ZuluSCSI Mini V1.0 (Discontinued)**        | DB25M                   | Aways on             | microSD          | No                 | ABS Plastic Enclosure                                    |
+| **ZuluSCSI RP2040 Compact**                  | 50 pin IDC ribbon       | Jumper-controlled    | microSD          | Yes                |                                                          |
+| **ZuluSCSI RP2040 Compact Homebrew**         | 50 pin IDC ribbon       | Jumper-controlled    | microSD          | Yes                | "Kit-based, half-size"                                   |
+| **ZuluSCSI V1.1**                            | 50 pin IDC ribbon       | DIP switch on/off    | Fulll Size SD    | No                 | "The Original ZuluSCSI, now discontinued"                |
+| **ZuluSCSI V1.2**                            | 50 pin IDC ribbon       | DIP switch on/off    | Fulll Size SD    | No                 |                                                          |
+| **"ZuluSCSI RP2040 2.5"" Laptop/PowerBook"** | "2.5"" internal ribbon" | Aways on             | microSD          | No                 | "For Laptops and other devices that use 2.5"" SCSI HDDs" |
 
 All ZuluSCSI devices are compatible with a wide range of SCSI enabled computers and devices, and are capable of emulating a range of different devices, including hard drives, CD-ROMs, SCSI floppy, and removable media. All models can operate solely on power from the SCSI connector in most instances, when SCSI termination power is provided. 
 
