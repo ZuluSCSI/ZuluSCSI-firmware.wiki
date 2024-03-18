@@ -2,13 +2,13 @@
 
 ### Theory of operation
 
-1: Set EnableUSBMassStorage=1 in the [SCSI] section of zuluscsi.ini
-2: Connect ZuluSCSI to a computer with a USB cable. **The device ZuluSCSI is installed in must be powered off!**
-3: ZuluSCSI LED should turn on solid and begin blinking.
-4: A drive corresponding to your SD card should show up in finder/explorer/etc.
-5: Perform any changes you wish. 
-6: Eject the drive/drag to trash to eject.
-7: ZuluSCSI LED should go out as ZuluSCSI resumes normal operation. 
+1. Set EnableUSBMassStorage=1 in the [SCSI] section of zuluscsi.ini
+1. Connect ZuluSCSI to a computer with a USB cable. **The device ZuluSCSI is installed in must be powered off!**
+1. ZuluSCSI LED should turn on solid and begin blinking.
+1. A drive corresponding to your SD card should show up in finder/explorer/etc.
+1. Perform any changes you wish. 
+1. Eject the drive/drag to trash to eject.
+1. ZuluSCSI LED should go out as ZuluSCSI resumes normal operation. 
 
 The USB cable can now be unplugged and the device attached to ZuluSCSI may be powered on.
 
