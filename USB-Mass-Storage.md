@@ -11,11 +11,12 @@
 1. ZuluSCSI LED should go out as ZuluSCSI resumes normal operation. 
 
 The USB cable can now be unplugged and the device attached to ZuluSCSI may be powered on.
+**If a USB cable is not attached, ZuluSCSI will proceed to function normally after a short delay.**
 
 ### Important notes
 
 - ZuluSCSI start-up will be delayed up to a second with Mass Storage enabled.
-- While in Mass Storage mode, ZuluSCSI **will not act as a SCSI emulator**. This is expected behavior: don't turn on the device ZuluSCSI is installed in while using MSC mode as it will not see any Zulu disks.
+- If ZuluSCSI has entered Mass Storage mode, ZuluSCSI **will not act as a SCSI emulator**. This is expected behavior: don't turn on the device ZuluSCSI is installed in while using MSC mode as it will not see any Zulu disks.
 - It may take 10-15 seconds for the SD card to become accessible on the PC during which the LED will be blinking. This is normal. Transfer speeds are USB 1.1 speeds of around 1MB/second. Fast blinking represents reads, slow blinking represents writes.
 - If the LED goes out instead of beginning to blink when plugged into a PC, ZuluSCSI did not enter mass storage mode. Try unplugging ZuluSCSI and plugging it back in, as this can occur if the computer is slow to scan the USB device.
 - **Do not allow the computer to go to sleep while a transfer is in progress. ZuluSCSI may eject itself if the computer goes to sleep.** 
