@@ -38,16 +38,18 @@ In response to ongoing global electronics component shortages, ZuluSCSI developm
 
 ### <a id="introduction-models"></a> ZuluSCSI Models
 
-| **Device Version**                           | **Connector type**      | **SCSI Termination** | **SD card type** | ** SCSI Initiator Mode** | **Other Details**                                        |
+| **Device Version**                           | **Connector type**      | **SCSI Termination** | **SD card type** | **SCSI Initiator Mode** | **Other Details**                                        |
 |----------------------------------------------|-------------------------|----------------------|------------------|--------------------|----------------------------------------------------------|
 | **ZuluSCSI RP2040**                          | 50 pin IDC ribbon       | DIP switch on/off    | Fulll Size SD    | Yes                | Optional DB25 footprint                                  |
 | **ZuluSCSI RP2040 Mini**                     | DB25M                   | Aways on             | microSD          | No                 | ABS Plastic Enclosure                                    |
+| **ZuluSCSI Pico Slim (DB25)**                | DB25M   | Aways on      | microSD              | No                 | [DaynaPORT Ethernet (Wi-Fi) emulation](https://github.com/ZuluSCSI/ZuluSCSI-firmware/wiki/WiFi-DaynaPORT-Ethernet-emulation) & 3D-printed enclosure |
 | **ZuluSCSI Mini V1.0 (Discontinued)**        | DB25M                   | Aways on             | microSD          | No                 | ABS Plastic Enclosure                                    |
 | **ZuluSCSI RP2040 Compact**                  | 50 pin IDC ribbon       | Jumper-controlled    | microSD          | Yes                |                                                          |
-| **ZuluSCSI RP2040 Compact Homebrew**         | 50 pin IDC ribbon       | Jumper-controlled    | microSD          | Yes                | "Kit-based, half-size"                                   |
-| **ZuluSCSI V1.1**                            | 50 pin IDC ribbon       | DIP switch on/off    | Fulll Size SD    | No                 | "The Original ZuluSCSI, now discontinued"                |
+| **ZuluSCSI RP2040 Compact Homebrew**         | 50 pin IDC ribbon       | Jumper-controlled    | microSD          | Yes                | Kit-based, half-size                                   |
+| **ZuluSCSI V1.1**                            | 50 pin IDC ribbon       | DIP switch on/off    | Fulll Size SD    | No                 | The Original ZuluSCSI, now discontinued                |
 | **ZuluSCSI V1.2**                            | 50 pin IDC ribbon       | DIP switch on/off    | Fulll Size SD    | No                 |                                                          |
-| **"ZuluSCSI RP2040 2.5"" Laptop/PowerBook"** | "2.5"" internal ribbon" | Aways on             | microSD          | No                 | "For Laptops and other devices that use 2.5"" SCSI HDDs" |
+| **ZuluSCSI RP2040 2.5" Laptop/PowerBook** | 2.5"" internal ribbon | Aways on             | microSD          | No                 | For Laptops and other devices that use 2.5"" SCSI HDDs |
+
 
 All ZuluSCSI devices are compatible with a wide range of SCSI enabled computers and devices, and are capable of emulating a range of different devices, including hard drives, CD-ROMs, SCSI floppy, and removable media. All models can operate solely on power from the SCSI connector in most instances, when SCSI termination power is provided. 
 
