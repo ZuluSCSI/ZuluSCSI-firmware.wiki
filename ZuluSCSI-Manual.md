@@ -73,7 +73,7 @@ When the update is complete, ZuluSCSI will delete the firmware file from the SD 
 
 ### <a id="dip-switches"></a> Configuration switch settings
 
-ZuluSCSI RP2040 and V1.1 include a four-position DIP switch. By default, TERM (termination) is on, and all others are off.
+ZuluSCSI RP2040, V1.1, and V1.2 include a four-position DIP switch. By default, TERM (termination) is on, and all others are off.
 
 ### TERM
 
@@ -115,9 +115,8 @@ Create or copy a single (or up to six), valid disk image file to the root direct
 
 Image files named "CDx.iso" or "CDx.img" will automatically be configured by the ZuluSCSI firmware as a removable SCSI CD-ROM drive, with a standard 2048-byte sector size.  
 
-To use your ZuluSCSI with the original, un-patched **Apple HD SC Setup** or **Drive Setup** formatting utility included with earlier Macintosh operating systems, you must enable Apple quirks mode. 
+To use your ZuluSCSI with the original, un-patched **Apple HD SC Setup** or **Drive Setup** formatting utility included with earlier Macintosh operating systems, you must enable Apple quirks mode. With ZuluSCSI RP2040/Pico based boards, this is accomplished by setting "System=Mac" or "System=MacPlus" in a zuluscsi.ini file. This changes the SCSI product & manufacturer IDs to values that Apple's HD SC Setup utility has whitelisted as supported:
 
-With blue-colored full-sized ZuluSCSI V1.1, you can switch the SW1 DIP switch (closest to the SD card socket) ON. This switch changes the SCSI product & manufacturer IDs to values that Apple's HD SC Setup utility has whitelisted as supported. 
 With red-colored ZuluSCSI RP2040-based boards, you must set the "System=Mac" _or_ "System=MacPlus" parameter in the [SCSI] section of your zuluscsi.ini file:
 
     [SCSI]
