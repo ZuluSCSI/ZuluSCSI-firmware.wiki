@@ -1,4 +1,4 @@
-# How to enable Ultra SCSI support
+# How to enable Ultra SCSI support on ZuluSCSI RP2040/Pico
 
 As of firmware revision v2024.12.03, there is _preliminary/beta-grade_ support for synchronous transfer rates above 10MB/second. Your SCSI controller must support this. **All classic 68K and PowerPC Macintosh computers do not contain a built-in SCSI controller that is capable of supporting SCSI at speeds of above 10 megabytes per second.**
 
