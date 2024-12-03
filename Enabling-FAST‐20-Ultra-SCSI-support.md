@@ -12,6 +12,8 @@ SpeedGrade=TurboMax
 MaxSyncSpeed=20
 ```
 
+With a ZuluSCSI RP2040 or Pico, the first parameter instructs the firmware to overclock the RP2040 to 250MHz, from the default clock rate of 133MHz. No active or passive cooling is needed in our testing.
+
 ## Performance 
 
 With Ultra SCSI mode enabled, maximum read throughput of approximately 17.5MB/sec is achievable, which represents an 80% improvement in read performance. Maximum write speeds of up to 11MB/second have been observed. 
