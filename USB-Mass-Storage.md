@@ -24,3 +24,6 @@ The USB cable can now be unplugged (or it may be left plugged in to access Seria
 - Once mass storage mode has been exited, or if it was never entered, it is not possible to enter mass storage mode again until the ZuluSCSI has been powered off.
 - A SD card must be installed in the ZuluSCSI to use mass storage mode. It will not enter mass storage mode otherwise.
 - It is not currently possible to "live edit" the SD card's contents while still functioning as a SCSI emulator, due to a high probability of corrupting filesystem(s).
+
+### Access to individual disk images via USB -
+This is a new experimental feature as of v2025.02.05. When **USBMassStoragePresentImages** is enabled in [zuluscsi.ini](https://raw.githubusercontent.com/ZuluSCSI/ZuluSCSI-firmware/refs/heads/main/zuluscsi.ini), any RP2040/RP2350 based ZuluSCSI will present all configured eligible images as LUNs. If no images are available, it will fall back to presenting the entire SD card as storage. **Eligibility is defined by if the image can be expected to contain a partition table or not; we can't put an optical device as a removable drive.**
