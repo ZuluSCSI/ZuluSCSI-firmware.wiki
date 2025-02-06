@@ -26,7 +26,7 @@ The USB cable can now be unplugged (or it may be left plugged in to access Seria
 - It is not currently possible to "live edit" the SD card's contents while still functioning as a SCSI emulator, due to a high probability of corrupting filesystem(s).
 
 ### Access to individual disk images via USB
-WARNING: You can _easily_ destroy your data by accident if you do not fully understand what you are doing with this functionality. **Always** make back-ups of your disk images before trying out new experimental feature. 
+First and foremost, a warning: You can _easily_ **destroy your data by accident** if you do not fully understand what you are doing with this functionality. **Always** make back-ups of your disk images before trying out any new experimental feature. 
 
 This is a new experimental feature as of v2025.02.05. When **USBMassStoragePresentImages** is enabled in [zuluscsi.ini](https://raw.githubusercontent.com/ZuluSCSI/ZuluSCSI-firmware/refs/heads/main/zuluscsi.ini), any RP2040/RP2350 based ZuluSCSI will present all configured eligible images as individual USB drives. 
 
