@@ -40,6 +40,7 @@ In response to ongoing global electronics component shortages, ZuluSCSI developm
 
 | **Device Version**                           | **Connector type**      | **SCSI Termination** | **SD card type** | **SCSI Initiator Mode** | **Other Details**                                        |
 |----------------------------------------------|-------------------------|----------------------|------------------|--------------------|----------------------------------------------------------|
+| **ZuluSCSI Blaster**                          | 50 pin IDC ribbon       | DIP switch on/off    | Fulll Size SD    | Yes                | i2s header for CD Audio DAC and GPIO expansion block                                  |
 | **ZuluSCSI RP2040**                          | 50 pin IDC ribbon       | DIP switch on/off    | Fulll Size SD    | Yes                | Optional DB25 footprint                                  |
 | **ZuluSCSI RP2040 Mini**                     | DB25M                   | Aways on             | microSD          | No                 | ABS Plastic Enclosure                                    |
 | **ZuluSCSI Pico Slim (DB25)**                | DB25M   | Aways on      | microSD              | No                 | [DaynaPORT Ethernet (Wi-Fi) emulation](https://github.com/ZuluSCSI/ZuluSCSI-firmware/wiki/WiFi-DaynaPORT-Ethernet-emulation) & 3D-printed enclosure |
@@ -73,18 +74,18 @@ When the update is complete, ZuluSCSI will delete the firmware file from the SD 
 
 ### <a id="dip-switches"></a> Configuration switch settings
 
-ZuluSCSI RP2040, V1.1, and V1.2 include a four-position DIP switch. By default, TERM (termination) is on, and all others are off.
+The full-size ZuluSCSI RP2040 and ZuluSCSI Blaster boards include a three-position DIP switch. By default, SCSI termination is enabled, and all others are off.
+ZuluSCSI V1.1 and V1.2 include a four-position DIP switch. By default, TERM (termination) is on, and all others are off.
 
 ### TERM
 
 Termination should remain on if ZuluSCSI is the last physical device on the SCSI bus.
 
-### BOOT
+### BOOT/BOOTLOADER mode
 
-The BOOT/BOOTLOADER DIP switch is primarily meant for firmware recovery, and must not be enabled for normal operation.
-When enabled, on blue ZuluSCSI V1.x boards, the DFU bootloader is executed instead of the normal ZuluSCSI firmware. 
-When enabled, on red ZuluSCSI RP2040-based boards, the ROM-based UF2 bootloader is executed instead of the normal ZuluSCSI firmware. 
+On full-size ZuluSCSI Blaster and RP2040 boards, there is a momentary-contact button which, when held down at time of power-up, will bypass firmware execution and enter the in-ROM bootloader mode, allowing you to re-flash firmware from a uf2 file. This is primarily needed for firmware recovery.
 
+Earlier revisions of ZuluSCSI V1.1 and ZuluSCSI RP2040 had a BOOT/BOOTLOADER DIP switch, instead of a momentary-contact button.
 
 ### <a id="troubleshooting"></a>Troubleshooting
 
@@ -97,27 +98,29 @@ Upon initial power-on, the activity LED also reports following status conditions
 - 5 fast blinks: SD card not detected
 - Continuous morse pattern: firmware crashed, morse code indicates crash location
 
-If a crash occurrs, the firmware will also attempt to save information to a separate `zuluerr.txt` log file, on the root of the SD card.
-
-No LED activity: verify the 'BOOT' configuration switch is OFF.
+If a crash occurs, the firmware will also attempt to save information to a separate `zuluerr.txt` log file, on the root of the SD card.
 
 ## <a id="using-the-ZuluSCSI"></a> Using your ZuluSCSI
 
 ## <a id="SD-card-requirements"></a> SD card requirements
 
- ZuluSCSI firmware requires a MBR/DOS-partitioned SD card, which must be labeled SDHC or SDXC, and at least one FAT32 or exFAT-formatted SD partition. With blue ZuluSCSI V1.x boards, Older SD cards manufactured prior to around 2008, generally ~4GB and smaller, may not be detected by the SDIO interface of the microcontroller. This is a hardware/silicon limitation. ZuluSCSI has no upper limit on the size of SD cards it is compatible with, and is known to work with large 256GB and 400GB SD cards which are currently commercially available. SD cards partitioned with GPT (GUID Partition Map) can not be read by ZuluSCSI, and the ZuluSCSI will not detect such SD cards, resulting in the LED flashing five times.
+ZuluSCSI firmware requires an MBR/DOS-partitioned SD card, which must be labeled SDHC or SDXC, and at least one FAT32 or exFAT-formatted SD partition. 
+
+ZuluSCSI has no upper limit on the size of SD cards it is compatible with, and is known to work with large 256GB and 400GB SD cards which are currently commercially available. The maximum size supported by the SDXC specification is 2GB.
+
+SD cards partitioned with GPT (GUID Partition Map) can not be read by ZuluSCSI, and the ZuluSCSI will not detect such SD cards, resulting in the LED flashing five times.
 
 ### <a id="using-quickstart"></a> Quickstart guide
 
 These steps get your ZuluSCSI up and running quickly, emulating a single SCSI hard drive.
 
-Create or copy a single (or up to six), valid disk image file to the root directory of an MBR/DOS-partitioned FAT32 or exFAT-formatted SD card of any capacity. Name the image "HDx.img" or "HDx.hda", where 'x' is a unique SCSI ID, between 0 and 6 (ID 7 is often the controller's ID).
+Create or copy a single (or up to seven), valid disk image file to the root directory of an MBR/DOS-partitioned FAT32 or exFAT-formatted SD card of any capacity. Name the image "HDx.img" or "HDx.hda", where 'x' is a unique SCSI ID, between 0 and 6 (ID 7 is often the controller's ID).
 
 Image files named "CDx.iso" or "CDx.img" will automatically be configured by the ZuluSCSI firmware as a removable SCSI CD-ROM drive, with a standard 2048-byte sector size.  
 
 To use your ZuluSCSI with the original, un-patched **Apple HD SC Setup** or **Drive Setup** formatting utility included with earlier Macintosh operating systems, you must enable Apple quirks mode. With ZuluSCSI RP2040/Pico based boards, this is accomplished by setting "System=Mac" or "System=MacPlus" in a zuluscsi.ini file. This changes the SCSI product & manufacturer IDs to values that Apple's HD SC Setup utility has whitelisted as supported:
 
-With red-colored ZuluSCSI RP2040-based boards, you must set the "System=Mac" _or_ "System=MacPlus" parameter in the [SCSI] section of your zuluscsi.ini file:
+With red-ZuluSCSI Blaster and/or RP2040-based boards, you must set the "System=Mac" _or_ "System=MacPlus" parameter in the [SCSI] section of your zuluscsi.ini file:
 
     [SCSI]
     System=Mac
@@ -166,7 +169,7 @@ For example, vintage Macintosh computers used HFS or Hierarchical File System fo
 
 ### <a id="connectors-sd-card-slot"></a> SD Card Slot
 
-The full-size version of ZuluSCSI has a full-size SD card slot. The compact, laptop, and mini versions of ZuluSCSI have MicroSD card slots. All versions support SD, SDHC, and SDXC cards.
+The full-size versions of ZuluSCSI has a full-size SD card slot. The compact, laptop, and mini versions of ZuluSCSI have MicroSD card slots. All versions support SD, SDHC, and SDXC cards.
 
 ### <a id="connectors-internal-scsi-header"></a> Internal SCSI Header
 
@@ -176,19 +179,23 @@ The full-size, compact, and laptop versions of ZuluSCSI have a 50-pin internal S
 
 The mini version of ZuluSCSI has a DB-25 male external SCSI connector. This can be connected directly to a DB-25 female port, as found on the back of vintage Macs from the Macintosh Plus onward.
 
-The full-size version of ZuluSCSI has an unpopulated footprint for a DB-25 female connector. If soldered on, the ZuluSCSI can be connected to the external SCSI port of vintage Macs with a straight-through DB-25 cable.
+The full-size version of ZuluSCSI RP2040 has an unpopulated footprint for a DB-25 female connector. If soldered on, the ZuluSCSI can be connected to the external SCSI port of vintage Macs with a straight-through DB-25 cable.
 
 ### <a id="connectors-floppy-berg-connector"></a> Floppy (Berg) Connector
 
-The full-size and compact versions of ZuluSCI have unpopulated footprints for a Floppy-style Berg connector. This can be used to supply +5V power to the ZuluSCSI if the host machine does not provide termination power. The +12V power line is ignored. It is safe (but unnecessary) to supply +5V power through this connector while the ZuluSCSI is receiving power from another source.
+All ZuluSCSI Blaster boards ship with an installed floppy-style Berg power connector.
+
+The full-size RP2040 and compact versions of ZuluSCSI have unpopulated footprints for a Floppy-style Berg connector. This can be used to supply +5V power to the ZuluSCSI if the host machine does not provide termination power. The +12V power line is ignored. It is safe (but unnecessary) to supply +5V power through this connector while the ZuluSCSI is receiving power from another source.
 
 ### <a id="connectors-usb-port"></a> USB Port
 
-All versions of ZuluSCSI have a Micro-USB Type-B port. This can be used to supply +5V power to the ZuluSCSI if the host machine does not provide termination power. It is safe (but unnecessary) to supply +5V power through this connector while the ZuluSCSI is receiving power from another source.
+ZuluSCSI Blaster is equipped with a USB-C port.
+
+All ZuluSCSI RP2040 and ZuluSCSI V1.x boards have a Micro-USB Type-B port. This can be used to supply +5V power to the ZuluSCSI if the host machine does not provide termination power. It is safe (but unnecessary) to supply +5V power through this connector while the ZuluSCSI is receiving power from another source.
 
 In addition, the USB port can be used as an alternate method to flash the ZuluSCSI with updated firmware. See the [firmware repository](https://github.com/ZuluSCSI/ZuluSCSI-firmware) for details.
 
-In addition to power and firmware updates, ZuluSCSI RP2040 has support for USB serial emulation, allowing you to view the output of the zululog file in real time. This is particuarly useful in initiator mode, as it allows you to view the status and progress of a drive imaging operation.
+In addition to power and firmware updates, ZuluSCSI Blaster and RP2040 have support for USB serial emulation, allowing you to view the output of the zululog file in real time. This is particularly useful in initiator mode, as it allows you to view the status and progress of a drive imaging operation.
 
 ### <a id="connectors-led-header"></a> LED Header
 
