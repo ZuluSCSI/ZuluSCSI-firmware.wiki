@@ -30,17 +30,17 @@
 
 ### <a id="introduction-overview"></a> Overview
 
-ZuluSCSI is a SCSI hard drive emulator. Physical disk devices are represented by images stored on a SD card. 
+ZuluSCSI is a family of advanced SCSI storage emulators. Physical disk devices are represented by images stored on a SD card. 
 
 ### <a id="introduction-history"></a> ZuluSCSI History & Lineage
 
-In response to ongoing global electronics component shortages, ZuluSCSI development began in November, 2021 by Rabbit Hole Computing. ZuluSCSI is different from other SD card SCSI emulation devices and projects. Unlike with SCSI2SD, no configuration utility is used or necessary. All necessary ZuluSCSI documentation is here.
+In response to ongoing global electronics component shortages, ZuluSCSI development began in November, 2021 by Rabbit Hole Computing. ZuluSCSI is different from other SD card SCSI emulation devices and projects.
 
 ### <a id="introduction-models"></a> ZuluSCSI Models
 
 | **Device Version**                           | **Connector type**      | **SCSI Termination** | **SD card type** | **SCSI Initiator Mode** | **Other Details**                                        |
 |----------------------------------------------|-------------------------|----------------------|------------------|--------------------|----------------------------------------------------------|
-| **ZuluSCSI Blaster**                          | 50 pin IDC ribbon       | DIP switch on/off    | Fulll Size SD    | Yes                | i2s header for CD Audio DAC and GPIO expansion block                                  |
+| **ZuluSCSI Blaster**                          | 50 pin IDC ribbon       | DIP switch on/off    | Fulll Size SD    | Yes                | USB-C, i2s header for CD Audio DAC and GPIO expansion block                                  |
 | **ZuluSCSI RP2040**                          | 50 pin IDC ribbon       | DIP switch on/off    | Fulll Size SD    | Yes                | Optional DB25 footprint                                  |
 | **ZuluSCSI RP2040 Mini**                     | DB25M                   | Aways on             | microSD          | No                 | ABS Plastic Enclosure                                    |
 | **ZuluSCSI Pico Slim (DB25)**                | DB25M   | Aways on      | microSD              | No                 | [DaynaPORT Ethernet (Wi-Fi) emulation](https://github.com/ZuluSCSI/ZuluSCSI-firmware/wiki/WiFi-DaynaPORT-Ethernet-emulation) & 3D-printed enclosure |
