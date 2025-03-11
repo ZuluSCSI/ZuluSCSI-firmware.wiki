@@ -7,6 +7,7 @@ With verbose log messages disabled (debug DIP switch OFF), here is best-case SCS
 
 | Platform | Read | write |
 | -------- | ------- | ---- |
+| Blaster | 17.5 MB/sec | 11 MB/sec |
 | RP2040 | 9.5 MB/sec | 6 MB/sec |
 | V1.1 | 3.5MB/sec | 2 MB/sec |
 | V1.0 | 2.4MB/sec | 2 MB/sec |
