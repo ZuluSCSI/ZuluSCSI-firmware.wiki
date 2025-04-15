@@ -106,7 +106,7 @@ If a crash occurs, the firmware will also attempt to save information to a separ
 
 ZuluSCSI firmware requires an MBR/DOS-partitioned SD card, which must be labeled SDHC or SDXC, and at least one FAT32 or exFAT-formatted SD partition. 
 
-ZuluSCSI has no upper limit on the size of SD cards it is compatible with, and is known to work with large 256GB and 400GB SD cards which are currently commercially available. The maximum size supported by the SDXC specification is 2GB.
+ZuluSCSI has no upper limit on the size of SD cards it is compatible with, and is known to work with large 256GB and 400GB SD cards which are currently commercially available. The maximum size supported by the SDXC specification is 2 TB.
 
 SD cards partitioned with GPT (GUID Partition Map) can not be read by ZuluSCSI, and the ZuluSCSI will not detect such SD cards, resulting in the LED flashing five times.
 
