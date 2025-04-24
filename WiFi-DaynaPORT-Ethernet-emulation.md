@@ -2,6 +2,7 @@
 
 ### Requirements
 
+* A ZuluSCSI Blaster with RM2 add-on module OR
 * A ZuluSCSI Pico or [ZuluSCSI Pico Slim](https://shop.rabbitholecomputing.com/products/zuluscsi-rp2040-pico-slim), paired with a Pico W is required to utilize SCSI Ethernet emulation.
 * A Macintosh computer running System 6 or later.
 * Either OpenTransport or MacTCP. 
