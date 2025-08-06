@@ -39,7 +39,7 @@ At initialization, ZuluSCSI logs details and detected image files to `zululog.tx
 
 ### <a id="firmware-update"></a> Updating firmware
 
-ZuluSCSI boards are firmware-updateable. To update, download and copy the ZuluSCSI universal firmware zip file to the root directory of an SD card, then apply power to the ZuluSCSI. The ZuluSCSI will self update. For approximately two seconds, the LED will flash rapidly. The latest firmware updates are available from [https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases](https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases)
+ZuluSCSI boards are firmware updatable. To update, download and copy the ZuluSCSI universal firmware zip file to the root directory of an SD card, then apply power to the ZuluSCSI. The ZuluSCSI will self update. For approximately two seconds, the LED will flash rapidly. The latest firmware updates are available from [https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases](https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases)
 
 When the update is complete, ZuluSCSI will delete the firmware file from the SD card, and will then automatically reboot, using the new firmware.
 
@@ -47,9 +47,18 @@ When the update is complete, ZuluSCSI will delete the firmware file from the SD 
 
 ZuluSCSI Wide is equipped with a three-position DIP switch, labeled SW1. By default, SCSI termination is enabled (#3), and all others are off.
 
+### INITIATOR
+
+The INITIATOR DIP switch determines whether the ZuluSCSI Wide board acts as either a SCSI device (the default) or a SCSI host/controller, AKA a SCSI initiator. The initiator DIP switch must remain in the default off position to use your ZuluSCSI as a SCSI device with a computer.
+
+### DEBUG LOG
+The Debug Log DIP switch is disabled by default, and should remain so during normal operation. Debug mode can also be enabled by setting `debug=1` in a zuluscsi.ini file. When the DEBUG LOG DIP switch is enabled, the ZuluSCSI firmware will write a significant quantity of diagnostic information to the SD card, which has a detrimental effect on overall (read and write) performance. 
+
+
+
 ### SCSI TERM.
 
-The SCSI TERM DIP switch should remain on if ZuluSCSI is the last physical device on the SCSI bus.
+The SCSI TERM. DIP switch should remain on if ZuluSCSI is the last physical device on the SCSI bus.
 
 ### BOOTLOADER mode/button
 
