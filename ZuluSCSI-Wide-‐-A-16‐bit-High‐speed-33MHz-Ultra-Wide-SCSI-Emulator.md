@@ -15,7 +15,7 @@
 
   * [SD Card Slot](#connectors-sd-card-slot)
   * [Internal SCSI Header](#connectors-internal-scsi-header)
-  * [Floppy (Berg) Connector](#connectors-floppy-berg-connector)
+  * [Power Connectors](#power-connectors)
   * [USB Port](#connectors-usb-port)
   * [LED Header](#connectors-led-header)
 
@@ -134,7 +134,7 @@ ZuluSCSI Wide is equipped with a half-pitch 68-pin Wide SCSI connector, labeled 
 
 In addition to this, an unpopulated standard 50 pin non-right-angle IDC connector can be soldered down to P1. ZuluSCSI Wide is capable of operating in both Wide and Narrow SCSI modes.
 
-### <a id="connectors-floppy-berg-connector"></a> Floppy (Berg) Connector
+### <a id="power-connectors"></a> Floppy (Berg) Connector
 
 All ZuluSCSI Wide boards ship with an installed four-pin Molex-style power connector, as found on traditional SCSI hard drives, but have an unpopulated footprint in the upper-left hand side of the board for a Floppy/Berg-style 0.1" header. ZuluSCSI does not use +12V DC.
 
