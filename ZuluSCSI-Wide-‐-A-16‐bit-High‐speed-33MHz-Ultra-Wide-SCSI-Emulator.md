@@ -10,8 +10,6 @@
   * [Quickstart Guide](#using-quickstart)
   * [Understanding SCSI](#using-scsi) 
   * [Installation](#using-installation)
-  * [General Use](#using-general)
-  * [Understanding File Systems](#using-formats)
 
 * [Connectors](#connectors)
 
@@ -130,9 +128,11 @@ ZuluSCSI Wide allows the use of modern SD storage media in place of a traditiona
 
 ZuluSCSI Wide is equipped with a full-size SD card slot.
 
-### <a id="connectors-internal-scsi-connector"></a> Internal 68-pin SCSI connector
+### <a id="connectors-internal-external-scsi-connector"></a> Internal/External 68-pin SCSI connector
 
-ZuluSCSI Wide is equipped with a half-pitch 68-pin Wide SCSI connector, labeled J1 on the Printed Circuit Board. In addition to this, an unpopulated standard 50 pin non-right-angle IDC connector can be soldered down to P1. ZuluSCSI Wide is capable of operating in both Wide and Narrow SCSI modes.
+ZuluSCSI Wide is equipped with a half-pitch 68-pin Wide SCSI connector, labeled J1 on the Printed Circuit Board. The metal shroud of the 68 pin connector is equipped with retention tabs for use with external 68 pin SCSI cables. Internal 68 pin SCSI ribbon cables usually do not have or use retention pins.
+
+In addition to this, an unpopulated standard 50 pin non-right-angle IDC connector can be soldered down to P1. ZuluSCSI Wide is capable of operating in both Wide and Narrow SCSI modes.
 
 ### <a id="connectors-floppy-berg-connector"></a> Floppy (Berg) Connector
 
