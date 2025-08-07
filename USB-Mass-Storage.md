@@ -2,7 +2,7 @@
 
 ### Theory of operation
 
-1. Set EnableUSBMassStorage=1 in the [SCSI] section of zuluscsi.ini
+1. Set ```EnableUSBMassStorage=1``` in the ```[SCSI]``` section of zuluscsi.ini
 1. Connect ZuluSCSI to a computer with a USB cable. **The device ZuluSCSI is installed in must be powered off!**
 1. ZuluSCSI LED should turn on solid and begin blinking. It is now in Mass Storage mode.
 1. A drive corresponding to your SD card will show up in finder/explorer/etc.
@@ -28,7 +28,7 @@ The USB cable can now be unplugged (or it may be left plugged in to access Seria
 ### Access to individual disk images via USB
 First and foremost, a warning: You can _easily_ **destroy your data by accident** if you do not fully understand what you are doing with this functionality. **Always** make back-ups of your disk images before trying out any new experimental feature. 
 
-This is a new experimental feature as of v2025.02.05. When **USBMassStoragePresentImages** is enabled in [zuluscsi.ini](https://raw.githubusercontent.com/ZuluSCSI/ZuluSCSI-firmware/refs/heads/main/zuluscsi.ini), any RP2040/RP2350 based ZuluSCSI will present all configured eligible images as individual USB drives, when attached to a modern computer.
+This is a new feature as of firmware v2025.02.05. When **USBMassStoragePresentImages** is enabled in [zuluscsi.ini](https://raw.githubusercontent.com/ZuluSCSI/ZuluSCSI-firmware/refs/heads/main/zuluscsi.ini), any RP2040/RP2350 based ZuluSCSI will present all configured eligible images as individual USB drives, when attached to a modern computer.
 
 If no images are available, it will fall back to presenting the entire SD card as storage. **Eligibility is defined by if the image can be expected to contain a partition table or not; we can't put an optical device as a removable drive.**
 
