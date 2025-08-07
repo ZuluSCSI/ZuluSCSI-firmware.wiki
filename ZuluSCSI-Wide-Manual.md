@@ -8,7 +8,6 @@
 
   * [SD card requirements](#SD-card-requirements)
   * [Quickstart Guide](#using-quickstart)
-  * [Understanding SCSI](#using-scsi) 
   * [Installation](#using-installation)
 
 * [Connectors](#connectors)
@@ -51,8 +50,6 @@ The INITIATOR DIP switch determines whether the ZuluSCSI Wide board acts as eith
 
 ### DEBUG LOG
 The Debug Log DIP switch is disabled by default, and should remain so during normal operation. Debug mode can also be enabled by setting `debug=1` in a zuluscsi.ini file. When the DEBUG LOG DIP switch is enabled, the ZuluSCSI firmware will write a significant quantity of diagnostic information to the SD card, which has a detrimental effect on overall (read and write) performance. 
-
-
 
 ### SCSI TERM.
 
@@ -98,18 +95,6 @@ Create or copy a file to the SD card's root directory, named `HD5.img`, `HD5.hda
 Always power down your vintage device. Connect the ZuluSCSI to the device's 50-pin SCSI cable, or external 25 pin connector. ZuluSCSI can often take power from the SCSI bus, so the floppy-style BERG power connecter can be left disconnected. 
 
 Power on your vintage device and start using your ZuluSCSI!
-
-### <a id="using-scsi"></a> Understanding SCSI
-
-The original SCSI standard allows a maximum of 7 devices to be connected to the host. Strictly speaking there is allowance for 8, but the host counts as one device, leaving only 7 IDs available.
-
-Each device must be assigned a unique ID ranging from 0 to 7. Multiple devices can be connected via daisy chain. Termination is required at either end of the SCSI bus (not the lowest and highest SCSI ID). Termination is also required for a single device SCSI chain. Termination absorbs the electrical signal reflections.
-
-Early SCSI devices are terminated with resistor packs, long, thin multi-pin yellow or black components near the 50-pin connector. If socketed, these can be removed, or otherwise switched out of the circuit to disable termination.
-
-An incorrectly configured SCSI chain will not operate, or may operate intermittently. It is critical to get SCSI IDs and termination correct.
-
-A SCSI inspector, such as SCSI Probe, will report if a SCSI chain is properly terminated.
 
 ### <a id="using-installation"></a> Installation
 
