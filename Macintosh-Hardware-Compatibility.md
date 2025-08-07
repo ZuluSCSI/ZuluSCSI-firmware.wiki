@@ -1,4 +1,4 @@
-ZuluSCSI is compatible with _all_ Macintosh computers that have a SCSI interface, all the way from the Macintosh Plus, up through the beige PowerMac G3's, which were the last Apple machines to ship with an on-board SCSI controller. With nearly all Macintosh systems, the maximum throughput that the on-board SCSI controller can support is significantly less than what ZuluSCSI can provide, throughput-wise, making the system itself the bottleneck, not the ZuluSCSI.
+All 50-pin ZuluSCSI models are compatible with _all_ Macintosh computers that have a SCSI interface, all the way from the Macintosh Plus, up through the beige PowerMac G3's, which were the last Apple machines to ship with an on-board SCSI controller. With nearly all Macintosh systems, the maximum throughput that the on-board SCSI controller can support is significantly less than what ZuluSCSI can provide, throughput-wise, making the system itself the bottleneck, not the ZuluSCSI.
 
 In order to use ZuluSCSI on a Macintosh Plus, you should set the following in your zuluscsi.ini file:
 
