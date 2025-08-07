@@ -21,7 +21,7 @@
 
 ## <a id="introduction-to-ZuluSCSI Wide"></a> Introduction to ZuluSCSI Wide
 
-ZuluSCSI Wide is based on the RP2350B microcontroller, and offers read performance of up to 33 megabytes per second on reads, and up to 15 megabytes per second for writes, when used with a suitable Class-10 or better SD card.
+ZuluSCSI Wide is a high-speed Ultra Wide-capable SCSI emulator, based on the RP2350B microcontroller, and offers read performance of up to 33 megabytes per second on reads, and up to 15 megabytes per second for writes, when used with a suitable Class-10 or better SD card.
 
 ## <a id="configuration"></a> ZuluSCSI Wide Configuration
 
