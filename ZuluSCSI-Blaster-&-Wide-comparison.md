@@ -16,5 +16,5 @@ ZuluSCSI Blaster and ZuluSCSI Wide both use the same RP2350B microcontroller. Bo
 | **Optional Wi-Fi**  | __$${\color{green}Yes}$$__ | $${\color{red}No}$$ | $${\color{red}No}$$ |
 | **Optional CD Audio emulation**  | $${\color{red}No}$$ | $${\color{green}Yes}$$ | $${\color{green}Yes}$$ |
 | **Power Connector**  | Berg/floppy | Molex HDD | None (SCA) |
-
+| **SD  Card socket**  | Full Size | Full Size | Full Size |
 
