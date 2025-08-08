@@ -1,4 +1,4 @@
-### ZuluSCSI Models
+### ZuluSCSI Blaster & ZuluSCSI Wide comparison
 
 ZuluSCSI Blaster and ZuluSCSI Wide both use the same RP2350B microcontroller. Both share some features, including USB-C and DIP-switch configurable:
 
