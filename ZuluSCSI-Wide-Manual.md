@@ -2,9 +2,9 @@
 
 ## Table of contents
 
-* [Introduction to ZuluSCSI-Wide](#introduction-to-ZuluSCSI-Wide)
+* [Introduction to ZuluSCSI Wide](#introduction-to-ZuluSCSI-Wide)
 
-* [Using ZuluSCSI](#using-the-ZuluSCSI)
+* [Using ZuluSCSI Wide](#using-the-ZuluSCSI)
 
   * [SD card requirements](#SD-card-requirements)
   * [Quickstart Guide](#using-quickstart)
@@ -36,7 +36,7 @@ At initialization, ZuluSCSI logs details and detected image files to `zululog.tx
 
 ### <a id="firmware-update"></a> Updating firmware
 
-ZuluSCSI boards are firmware updatable. To update, download and copy the ZuluSCSI universal firmware zip file to the root directory of an SD card, then apply power to the ZuluSCSI. The ZuluSCSI will self update. For approximately two seconds, the LED will flash rapidly. The latest firmware updates are available from [https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases](https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases)
+ZuluSCSI Wide is firmware updatable. To update, download and copy the ZuluSCSI universal firmware zip file to the root directory of an SD card, then apply power to the ZuluSCSI. The ZuluSCSI will self update. For approximately two seconds, the LED will flash rapidly. The latest firmware updates are available from [https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases](https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases)
 
 When the update is complete, ZuluSCSI will delete the firmware file from the SD card, and will then automatically reboot, using the new firmware.
 
