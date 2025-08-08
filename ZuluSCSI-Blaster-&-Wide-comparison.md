@@ -1,0 +1,18 @@
+### ZuluSCSI Models
+
+ZuluSCSI Blaster and ZuluSCSI Wide both use the same RP2350B microcontroller. Both share some features, including USB-C and DIP-switch configurable:
+
+* SCSI termination
+* Initiator mode
+* Debug logging
+
+| **ZuluSCSI Model**  | **Blaster**      | **Wide** | **Wide SCA** (coming Fall 2025) |
+|---------------------|----------|---------|---------|
+| **Microcontroller** | RP2350B  | RP2350B    | RP2350B    |
+| **SCSI connector**  | 50-pin 0.1" IDC  | 68-pin HPDB SCSI-II | 80-pin SCA |
+| **Maximum SCSI speed**  | 20 MB/sec | 40 MB/sec | 40 MB/sec|
+| **Maximum Read Speed**  | 18 MB/sec| 33 MB/sec  | 33 MB/sec|
+| **Maximum Write Speed**  | 11 MB/sec| 15 MB/sec | 15 MB/sec|
+| **Optional Wi-Fi**  | Yes | No  | No |
+| **Optional CD Audio emulation**  | No | Yes  | Yes |
+| **Power Connector**  | Berg/floppy | Molex HDD | None (SCA) |
