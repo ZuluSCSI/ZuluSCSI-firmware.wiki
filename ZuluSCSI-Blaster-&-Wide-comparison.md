@@ -14,7 +14,7 @@ ZuluSCSI Blaster and ZuluSCSI Wide both use the same RP2350B microcontroller. Bo
 | **Maximum Read Speed**           | 18 MB/sec| 33 MB/sec  | 33 MB/sec|
 | **Maximum Write Speed**          | 11 MB/sec| 15 MB/sec | 15 MB/sec|
 | **16-bit Ultra Wide SCSI**       | ❌      | ✅ | ✅ |
-| **SCSI Initiator Mode support ** | ✅      | ✅ | ✅ |
+| **SCSI Initiator Mode support** | ✅      | ✅ | ✅ |
 | **Optional Wi-Fi**               | ✅      | ❌ | ❌ |
 | **Optional CD Audio emulation**  | ✅      | ❌ | ❌ |
 | **Power Connector**              | Berg/floppy | Molex HDD | None (SCA) |
