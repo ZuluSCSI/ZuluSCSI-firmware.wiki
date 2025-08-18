@@ -20,7 +20,7 @@
 
 ## <a id="introduction-to-ZuluSCSI-Blaster"></a> Introduction to ZuluSCSI Blaster
 
-ZuluSCSI Blaster is a high-speed Ultra SCSI emulator based on the RP2350B microcontroller, and offers read performance of up to 33 megabytes per second on reads, and up to 15 megabytes per second for writes, when used with a suitable Class-10 or better SD card.
+ZuluSCSI Blaster is a high-speed Ultra SCSI emulator based on the RP2350B microcontroller. ZuluSCSI Blaster offers read performance of up to 18 megabytes per second, and up to 11 megabytes per second for writes, when used with a suitable Class-10 or better SD card.
 
 ZuluSCSI Blaster allows the use of modern SD storage media in place of a traditional mechanical SCSI drive. When you install a ZuluSCSI in a vintage computer, the computer does not know that it's operating with a modern, solid state drive. 
 
