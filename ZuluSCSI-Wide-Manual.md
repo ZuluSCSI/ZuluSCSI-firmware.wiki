@@ -18,7 +18,7 @@
   * [USB Port](#connectors-usb-port)
   * [LED Header](#connectors-led-header)
 
-## <a id="introduction-to-ZuluSCSI Wide"></a> Introduction to ZuluSCSI Wide
+## <a id="introduction-to-ZuluSCSI-Wide"></a> Introduction to ZuluSCSI Wide
 
 ZuluSCSI Wide is a high-speed Ultra Wide-capable SCSI emulator, based on the RP2350B microcontroller, and offers read performance of up to 33 megabytes per second on reads, and up to 15 megabytes per second for writes, when used with a suitable Class-10 or better SD card.
 
@@ -42,7 +42,7 @@ When the update is complete, ZuluSCSI will delete the firmware file from the SD 
 
 ### <a id="dip-switches"></a> Configuration switches and buttons
 
-ZuluSCSI Wide is equipped with a three-position DIP switch, labeled SW1. By default, SCSI termination is enabled (#3), and all others are off.
+ZuluSCSI Wide is equipped with a three-position DIP switch, labeled SW1. By default, SCSI termination is enabled (#3), and positions one and two are disabled.
 
 ### INITIATOR
 
