@@ -92,7 +92,7 @@ Image files named "CDx.iso" or "CDx.img" will automatically be configured by the
 
 Create or copy a file to the SD card's root directory, named `HD5.img`, `HD5.hda`, or `CD5.img`, replacing the 5 with your desired SCSI ID. Multiple SCSI devices can be emulated by naming different files with different IDs.
 
-Always power down your vintage device. Connect the ZuluSCSI to the device's 50-pin SCSI cable, or external 25 pin connector. ZuluSCSI can often take power from the SCSI bus, so the floppy-style BERG power connecter can be left disconnected. 
+Always power down your vintage device. Connect the ZuluSCSI to the device's 68-pin SCSI cable, then connect power.
 
 Power on your vintage device and start using your ZuluSCSI!
 
@@ -111,11 +111,11 @@ ZuluSCSI Wide allows the use of modern SD storage media in place of a traditiona
 
 ### <a id="connectors-sd-card-slot"></a> SD Card Slot
 
-ZuluSCSI Wide is equipped with a full-size SD card slot.
+ZuluSCSI Wide is equipped with a full-size push-push SD card slot.
 
 ### <a id="connectors-internal-external-scsi-connector"></a> Internal/External 68-pin SCSI connector
 
-ZuluSCSI Wide is equipped with a half-pitch 68-pin Wide SCSI connector, labeled J1 on the Printed Circuit Board. The metal shroud of the 68 pin connector is equipped with retention tabs for use with external 68 pin SCSI cables. Internal 68 pin SCSI ribbon cables usually do not have or use retention pins.
+ZuluSCSI Wide is equipped with a half-pitch 68-pin Wide SCSI connector, labeled J1 on the Printed Circuit Board. The metal shroud of the 68 pin connector is equipped with threaded screw holes, to allow use with external 68 pin SCSI cables. Internal 68 pin SCSI ribbon cables usually do not have or use retention pins.
 
 In addition to this, an unpopulated standard 50 pin non-right-angle IDC connector can be soldered down to P1. ZuluSCSI Wide is capable of operating in both Wide and Narrow SCSI modes.
 
