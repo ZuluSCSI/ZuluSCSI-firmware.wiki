@@ -30,7 +30,7 @@ The ZuluSCSI firmware searches for files named `HDn.img` or `HDn.hda`, where 'n'
 
 **Note: SCSI ID 7 is often reserved for the SCSI controller.** Unless you know your SCSI controller is using a different SCSI ID, it is strongly recommended that you avoid using SCSI ID 7 for drives/disk images.
 
-Initial support for SCSI IDs above 7 was implemented in firmware version [v2025.08.19](https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases/tag/v2025.08.19). If your ZuluSCSI Wide has an earlier firmware release on it, you must update to the latest firmware before you are able to use SCSI IDs above 7.
+Initial support for SCSI IDs above 7 was implemented in firmware version [v2025.08.19](https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases/tag/v2025.08.19). If your ZuluSCSI Wide has an earlier firmware release on it, you must update to the latest firmware before you are able to use SCSI IDs above 7. **In order to utilize SCSI IDs above 7, you MUST be using ZuluSCSI Wide on with a SCSI controller that supports 68/80-pin Wide SCSI.** 
 
 For SCSI IDs 0 - 9 use numeric values ```0 - 9```
 For SCSI IDs 10 - 15 use hexadecimal values ```A - F```
