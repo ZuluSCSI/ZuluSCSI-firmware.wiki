@@ -24,11 +24,22 @@ ZuluSCSI Wide is a high-speed Ultra Wide-capable SCSI emulator, based on the RP2
 
 ## <a id="configuration"></a> ZuluSCSI Wide Configuration
 
-Configure ZuluSCSI using files on a FAT32 or exFAT-formatted SD or microSD card.
+Configure ZuluSCSI using files on a FAT32 or exFAT-formatted SD or microSD card. Each image file with a unique SCSI ID will be presented to the host controller as a SCSI drive.
 
-ZuluSCSI searches the SD card for files with a specific filename structure, for files ending in `.img`, `.hda`, or `.iso` format.
+The ZuluSCSI firmware searches for files named `HDn.img` or `HDn.hda`, where 'n' is a unique SCSI ID (0-15). 
 
-The ZuluSCSI firmware searches for files named `HDn.img` or `HDn.hda`, where 'n' is a unique SCSI ID (0-7). Note: SCSI ID 7 is often reserved for the controller. Each file with a unique SCSI ID will be presented to the host controller as a SCSI drive.
+**Note: SCSI ID 7 is often reserved for the SCSI controller.** Unless you know your SCSI controller is using a different SCSI ID, it is strongly recommended that you avoid using SCSI ID 7 for drives/disk images.
+
+Initial support for SCSI IDs above 7 was implemented in firmware version [v2025.08.19](https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases/tag/v2025.08.19). If your ZuluSCSI Wide has an earlier firmware release on it, you must update to the latest firmware before you are able to use SCSI IDs above 7.
+
+For SCSI IDs 0 - 9 use numeric values ```0 - 9```
+For SCSI IDs 10 - 15 use hexadecimal values ```A - F```
+
+Usage examples:
+
+* CD-ROM drive on SCSI ID 11 - ```CDB-my-cd.iso```
+* Hard drive on SCSI ID 8 - ```HD8-my-hdd.img```
+
 
 ZuluSCSI can be configured in more detail via an optional text file named zuluscsi.ini. The [example file](https://github.com/ZuluSCSI/ZuluSCSI-firmware/blob/main/zuluscsi.ini) shows how to configure ZuluSCSI via the `zuluscsi.ini` file.
 
