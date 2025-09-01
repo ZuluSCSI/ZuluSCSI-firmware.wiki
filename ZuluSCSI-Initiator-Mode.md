@@ -1,11 +1,16 @@
-The ZuluSCSI initiator mode is specific to [ZuluSCSI Blaster](https://shop.rabbitholecomputing.com/blogs/news/zuluscsi-blaster) and ZuluSCSI RP2040-based full-size and Compact Homebrew ZuluSCSI models, and enables these ZuluSCSI models to initiate SCSI transfers from SCSI devices such as hard drives, CD-ROM drives, Magneto Optical drives, Zip/Jaz/Orb drives, and other removable drives. In order to enable initiator mode, the DIP switch labeled INITIATOR must be switched to the ON position. The current implementation allows you to image the contents of any hard drive it finds on the bus, to a file on an SD card. 
+The ZuluSCSI initiator mode is supported by the following ZuluSCSI Models:
+
+* [ZuluSCSI Blaster](https://shop.rabbitholecomputing.com/blogs/news/zuluscsi-blaster)
+* ZuluSCSI RP2040-based full-size and Compact Homebrew ZuluSCSI models
+* ZuluSCSI Pico Slim V1.3 and later (USB-C) - The original **microUSB**-equipped ZuluSCSI Pico Slim _does not_ support initiator mode.
+
+The Initiator mode functionality allows your ZuluSCSI models to initiate SCSI transfers from SCSI devices such as hard drives, CD-ROM drives, Magneto Optical drives, Zip/Jaz/Orb drives, and other removable drives. In order to enable initiator mode, the DIP switch labeled INITIATOR must be switched to the ON position. The current implementation allows you to image the contents of any hard drive it finds on the bus, to a file on an SD card. 
 
 As of firmware version 2023.5.4, the initiator mode support is considered production quality. Always make sure the SD card you're using has enough free capacity to fit the capacity of the hard drive you're dumping. If the drive you're dumping is larger than 4GB, you _must_ use an exFAT-formatted SD card, as FAT32's maximum file size is 4GB.
 
 Here's example output from zululog.txt, after a successful HDD read/dump:
 ```
 [10ms] Platform: ZuluSCSI RP2040
-[10ms] FW Version: 23.05.04-devel May  4 2023 14:54:07
 [11ms] DIP switch settings: debug log 0, termination 1
 [11ms] SCSI termination is enabled
 [12ms] Flash chip size: 4096 kB
