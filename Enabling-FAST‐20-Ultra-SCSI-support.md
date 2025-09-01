@@ -1,4 +1,4 @@
-NOTE: [ZuluSCSI Blaster](https://shop.rabbitholecomputing.com/blogs/news/zuluscsi-blaster) supports 20MB/sec Ultra SCSI by default, without any additional configuration parameters. The following settings are only necessary if you are using a ZuluSCSI RP2040 or ZuluSCSI Pico.
+NOTE: [ZuluSCSI Blaster](https://shop.rabbitholecomputing.com/blogs/news/zuluscsi-blaster) supports 20MB/sec Ultra SCSI by default, without any additional configuration parameters. The following settings are only necessary if you are using a **ZuluSCSI RP2040** or **ZuluSCSI Pico**.
 
 # How to enable Ultra SCSI support on ZuluSCSI RP2040/Pico
 
