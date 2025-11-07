@@ -24,7 +24,8 @@
   * [External SCSI Port](#connectors-external-scsi-port)
   * [Floppy (Berg) Connector](#connectors-floppy-berg-connector)
   * [USB Port](#connectors-usb-port)
-  * [LED Header](#connectors-led-header)
+  * [Activity LED Header](#connectors-led-header)
+  * [Qwiic connector/i2c header](#connectors-qwiic-i2c)
 
 ## <a id="introduction-to-ZuluSCSI"></a> Introduction to ZuluSCSI
 
@@ -38,27 +39,13 @@ In response to ongoing global electronics component shortages, ZuluSCSI developm
 
 ### <a id="introduction-models"></a> ZuluSCSI Models
 
-| **Device Version**                           | **Connector type**      | **SCSI Termination** | **SD card type** | **SCSI Initiator Mode** | **Other Details**                                        |
-|----------------------------------------------|-------------------------|----------------------|------------------|--------------------|----------------------------------------------------------|
-| **ZuluSCSI Blaster**                          | 50 pin IDC ribbon       | DIP switch on/off    | Full Size SD    | Yes                | USB-C, i2s header for CD Audio DAC and GPIO expansion block                                  |
-| **ZuluSCSI Wide**                          | 68-pin Half Pitch SCSI-2  | DIP switch on/off    | Full Size SD    | Yes                | USB-C, Eject button |
-| **ZuluSCSI RP2040**                          | 50 pin IDC ribbon       | DIP switch on/off    | Full Size SD    | Yes                | Optional DB25 footprint                                  |
-| **ZuluSCSI RP2040 Mini Rev 2025 & later**                     | DB25M                   | Aways on             | microSD          | Yes, via jumper only                 | ABS Plastic Enclosure                                    |
-| **ZuluSCSI RP2040 Mini Rev 2022**                     | DB25M                   | Aways on             | microSD          | No                 | ABS Plastic Enclosure                                    |
-| **ZuluSCSI Pico Slim (DB25)**                | DB25M   | Aways on      | microSD              | No                 | [DaynaPORT Ethernet (Wi-Fi) emulation](https://github.com/ZuluSCSI/ZuluSCSI-firmware/wiki/WiFi-DaynaPORT-Ethernet-emulation) & 3D-printed enclosure |
-| **ZuluSCSI Mini V1.0 (Discontinued)**        | DB25M                   | Aways on             | microSD          | No                 | ABS Plastic Enclosure                                    |
-| **ZuluSCSI RP2040 Compact**                  | 50 pin IDC ribbon       | Jumper-controlled    | microSD          | Yes                |                                                          |
-| **ZuluSCSI RP2040 Compact Homebrew**         | 50 pin IDC ribbon       | Jumper-controlled    | microSD          | Yes                | Kit-based, half-size                                   |
-| **ZuluSCSI V1.1**                            | 50 pin IDC ribbon       | DIP switch on/off    | Full Size SD    | No                 | The Original ZuluSCSI, now discontinued                |
-| **ZuluSCSI V1.2**                            | 50 pin IDC ribbon       | DIP switch on/off    | Full Size SD    | No                 |                                                          |
-| **ZuluSCSI RP2040 2.5" Laptop/PowerBook** | 2.5"" internal ribbon | Aways on             | microSD          | No                 | For Laptops and other devices that use 2.5"" SCSI HDDs |
-
-
 All ZuluSCSI devices are compatible with a wide range of SCSI enabled computers and devices, and are capable of emulating a range of different devices, including hard drives, CD-ROMs, SCSI floppy, and removable media. All models can operate solely on power from the SCSI connector in most instances, when SCSI termination power is provided. 
+
+The [ZuluSCSI Models](ZuluSCSI-Models)  wiki page contains a full list of ZuluSCSI products and models.
 
 ## <a id="configuration"></a> ZuluSCSI Configuration
 
-Configure ZuluSCSI using files on a FAT32 or exFAT-formatted SD or microSD card.
+How to configure ZuluSCSI using files on a FAT32 or exFAT-formatted SD or microSD card:
 
 ZuluSCSI searches the SD card for files with a specific filename structure, for files ending in `.img`, `.hda`, or `.iso` format.
 
@@ -116,9 +103,9 @@ SD cards partitioned with GPT (GUID Partition Map) can not be read by ZuluSCSI, 
 
 These steps get your ZuluSCSI up and running quickly, emulating a single SCSI hard drive.
 
-Create or copy a single (or up to seven), valid disk image file to the root directory of an MBR/DOS-partitioned FAT32 or exFAT-formatted SD card of any capacity. Name the image "HDx.img" or "HDx.hda", where 'x' is a unique SCSI ID, between 0 and 6 (ID 7 is often the controller's ID).
+Create or copy a single (or up to seven), valid disk image file to the root directory of an MBR/DOS-partitioned FAT32 or exFAT-formatted SD card of any capacity. Name the image `HDx.img` or `HDx.hda`, where 'x' is a unique SCSI ID, between 0 and 6 (ID 7 is often the controller's ID).
 
-Image files named "CDx.iso" or "CDx.img" will automatically be configured by the ZuluSCSI firmware as a removable SCSI CD-ROM drive, with a standard 2048-byte sector size.  
+Image files named `CDx.iso` or `CDx.img` will automatically be configured by the ZuluSCSI firmware as a removable SCSI CD-ROM drive, with a standard 2048-byte sector size.  
 
 To use your ZuluSCSI with the original, un-patched **Apple HD SC Setup** or **Drive Setup** formatting utility included with earlier Macintosh operating systems, you must enable Apple quirks mode. With ZuluSCSI RP2040/Pico based boards, this is accomplished by setting "System=Mac" or "System=MacPlus" in a zuluscsi.ini file. This changes the SCSI product & manufacturer IDs to values that Apple's HD SC Setup utility has whitelisted as supported:
 
@@ -127,7 +114,7 @@ With red-ZuluSCSI Blaster and/or RP2040-based boards, you must set the "System=M
     [SCSI]
     System=Mac
 
-If the SW1 switch on a ZuluSCSI V1.x is not in the on position (or, alternatively, Quirks=1 or System=Mac set in zuluscsi.ini), HD SC Setup will not recognise the ZuluSCSI as a suitable/usable SCSI hard drive due to its [limitations](#limitations-formatting). With SW1 off, you would need to use a third-party hard drive formatting utility, such as **Hard Disk Toolkit**, **Silverlining** or **Lido**. There is also a patched version of the **Apple HD SC Setup** utility available with the Apple-imposed limitations removed.
+If the SW1 switch on a ZuluSCSI V1.x is not in the on position (or, alternatively, Quirks=1 or System=Mac set in zuluscsi.ini), HD SC Setup will not recognize the ZuluSCSI as a suitable/usable SCSI hard drive due to its [limitations](#limitations-formatting). With SW1 off, you would need to use a third-party hard drive formatting utility, such as **Hard Disk Toolkit**, **Silverlining** or **Lido**. There is also a patched version of the **Apple HD SC Setup** utility available with the Apple-imposed limitations removed.
 
 Copy a file to the SD card's root directory, named `HD5.img`, `HD5.hda`, or `CD5.img`, replacing the 5 with your desired SCSI ID. Multiple SCSI devices can be emulated by naming different files with different IDs.
 
@@ -137,7 +124,7 @@ Power on your vintage device and start using your ZuluSCSI!
 
 ### <a id="using-scsi"></a> Understanding SCSI
 
-The original SCSI standard allows a maximum of 7 devices to be connected to the host. Strictly speaking there is allowance for 8, but the host counts as one device, leaving only 7 IDs available.
+The original SCSI standard allows a maximum of 7 devices to be connected to the host. Strictly speaking there is allowance for 8, but the host counts as one device, leaving only 7 IDs available. With 16-bit Wide SCSI, up to 15 SCSI devices can be present on the SCSI bus at one time.
 
 Each device must be assigned a unique ID ranging from 0 to 7. Multiple devices can be connected via daisy chain. Termination is required at either end of the SCSI bus (not the lowest and highest SCSI ID). Termination is also required for a single device SCSI chain. Termination absorbs the electrical signal reflections.
 
@@ -147,7 +134,7 @@ An incorrectly configured SCSI chain will not operate, or may operate intermitte
 
 A SCSI inspector, such as SCSI Probe, will report if a SCSI chain is properly terminated.
 
-The SCSI interface has been improved throughout the years. SCSI-1, the first generation, supports a 5 MB/s theoretical maximum transfer rate. Later, SCSI-2 improved reliability and increased speeds to 10 MB/s. The Macintosh II series used SCSI-1. The Power Macintosh Series used SCSI-2 for its internal SCSI bus.
+The SCSI interface has been improved throughout the years. SCSI-1, the first generation, supports a 5 MB/s theoretical maximum transfer rate. Later, SCSI-2 improved reliability and increased speeds to 10 MB/s. The Macintosh II series used SCSI-1. The Power Macintosh Series used SCSI-2 for its internal SCSI bus, and nearly all internal Macintosh SCSI controllers support 5 MB/second synchronous SCSI.
 
 ### <a id="using-installation"></a> Installation
 
@@ -165,7 +152,7 @@ When formatting mass storage devices, such as floppy discs and hard drives, it i
 
 The ZuluSCSI allows the use of modern SD storage media in place of a traditional mechanical SCSI drive. When you install a ZuluSCSI in a vintage computer, the computer does not know that it's operating with a modern, solid state drive. When formatting an SD card using a vintage computer, the card will be formatted _using the vintage file system._ In doing so, the SD card may no longer be accessible in modern computers, if the file system is no longer supported.
 
-For example, vintage Macintosh computers used HFS or Hierarchical File System for mass storage devices. This file system was used from 1985 until it was replaced by HFS+ (or HFS Extended) in 1998, with the introduction of Mac OS 8.1. If you use a ZuluSCSI on a vintage Mac and format the SD card with HFS, you may not be able to access the card's contents using a modern Macintosh. For more information, see [Limitations](#limitations).
+For example, vintage Macintosh computers used HFS or Hierarchical File System for mass storage devices. This file system was used from 1985 until it was replaced by HFS+ (or HFS Extended) in 1998, with the introduction of Mac OS 8.1. If you use a ZuluSCSI on a vintage Mac and format the SD card with HFS, you may not be able to access the card's contents using a modern Macintosh. 
 
 ## <a id="connectors"></a> Connectors
 
@@ -203,13 +190,6 @@ In addition to power and firmware updates, ZuluSCSI Blaster and RP2040 have supp
 
 The full-size, compact, and laptop versions of ZuluSCSI have an unpopulated footprint for a pin header (J304). A LED can be connected to that header as an external activity LED. The cathode (negative) end of the LED (the shorter leg) should be connected to the position marked “C”.
 
-<!--
-### <a id="using-advanced"></a> Advanced options
+### <a id=connectors-qwiic-i2c"></a> Qwiic connector/i2c header
 
-[Not yet written]
-<!--
-
-## <a id="limitations"></a> Limitations
-
-At present, ZuluSCSI 
--->
+[Qwiic](Qwiic-i2c) is a standardized, plug-and-play connectivity system developed by SparkFun Electronics. It uses a series of 4-pin JST SH connectors and cables to quickly and easily connect accessories and other peripherals. 
