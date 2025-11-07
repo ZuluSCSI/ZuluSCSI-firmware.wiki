@@ -1,4 +1,4 @@
-* ZuluSCSI Model
+# ZuluSCSI Models
 
 | **Device Version**                           | **Connector type**      | **SCSI Termination** | **SD card type** | **SCSI Initiator Mode** | **Other Details**                                        |
 |----------------------------------------------|-------------------------|----------------------|------------------|--------------------|----------------------------------------------------------|
