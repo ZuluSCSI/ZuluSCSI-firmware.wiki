@@ -190,6 +190,6 @@ In addition to power and firmware updates, ZuluSCSI Blaster and RP2040 have supp
 
 The full-size, compact, and laptop versions of ZuluSCSI have an unpopulated footprint for a pin header (J304). A LED can be connected to that header as an external activity LED. The cathode (negative) end of the LED (the shorter leg) should be connected to the position marked “C”.
 
-### <a id=connectors-qwiic-i2c"></a> Qwiic connector/i2c header
+### <a id="connectors-qwiic-i2c"></a> Qwiic connector/i2c header
 
 [Qwiic](Qwiic-i2c) is a standardized, plug-and-play connectivity system developed by SparkFun Electronics. It uses a series of 4-pin JST SH connectors and cables to quickly and easily connect accessories and other peripherals. 
