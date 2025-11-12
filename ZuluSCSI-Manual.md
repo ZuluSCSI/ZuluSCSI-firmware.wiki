@@ -146,6 +146,10 @@ If your device does not provide SCSI termination power (such as the Apple Macint
 
 Be sure to secure the ZuluSCSI properly to a suitable drive mounting bay using the ZuluSCSI mounting bracket. Only after the ZuluSCSI is connected and securely mounted, and your host device is safe to use, should you power on your host device.
 
+### <a id="using-general"></a> General Use
+
+General use instructions can be found in the the main [README](https://github.com/ZuluSCSI/ZuluSCSI-firmware/blob/main/README.md) document.
+
 ### <a id="using-formats"></a> Understanding filesystems
 
 When formatting mass storage devices, such as floppy discs and hard drives, it is done using a specific file system. Different operating systems use different file systems, such as NTFS for Windows and APFS for Macintosh. Other common formats are FAT, exFAT, HFS and HFS+.
