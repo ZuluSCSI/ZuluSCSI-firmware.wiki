@@ -4,6 +4,6 @@ All ZuluSCSI RP2040 (Compact, Pico/Pico Slim) and RP2350 (Blaster & Wide/Wide SC
 
 Due to hardware memory limitations, all ZuluSCSI V1.x hardware models do not currently support VHD image files.
 
-=== Unsupported
+## Unsupported
 * Dynamically-expanding VHD images
 * [VHDX (Version 2)](https://en.wikipedia.org/wiki/VHD_(file_format)#Virtual_Hard_Disk_(VHDX)) image files are currently not supported.
