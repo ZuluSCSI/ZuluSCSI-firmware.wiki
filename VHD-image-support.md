@@ -4,4 +4,6 @@ All ZuluSCSI RP2040 and RP2350 (Blaster & Wide/Wide SCA) hardware models support
 
 Due to hardware memory limitations, all ZuluSCSI V1.x hardware models do not currently support VHD image files.
 
-[VHDX (Version 2)](https://en.wikipedia.org/wiki/VHD_(file_format)#Virtual_Hard_Disk_(VHDX)) image files are currently not supported.
+=== Unsupported
+* Dynamically-expanding VHD images
+* [VHDX (Version 2)](https://en.wikipedia.org/wiki/VHD_(file_format)#Virtual_Hard_Disk_(VHDX)) image files are currently not supported.
