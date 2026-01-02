@@ -6,7 +6,7 @@ ZuluSCSI Blaster and ZuluSCSI Wide both use the same RP2350B microcontroller. Bo
 * Initiator mode
 * Debug logging
 
-| **ZuluSCSI Model**  | **Blaster**      | **Wide** | **Wide SCA** (coming Fall 2025) |
+| **ZuluSCSI Model**  | **Blaster**      | **Wide** | **Wide SCA** |
 |---------------------|----------|---------|---------|
 | **Microcontroller**              | RP2350B  | RP2350B    | RP2350B    |
 | **SCSI connector**               | 50-pin 0.1" IDC  | 68-pin HPDB SCSI-II | 80-pin SCA |
