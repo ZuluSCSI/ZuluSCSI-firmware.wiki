@@ -31,7 +31,7 @@
 
 ### <a id="introduction-overview"></a> Overview
 
-ZuluSCSI is a family of advanced SCSI storage emulators. Physical disk devices are represented by images stored on a SD card. 
+ZuluSCSI is a family of advanced SCSI storage emulators. Physical disk devices are represented by images stored on a SD card. The ZuluSCSI firmware is software-updatable and various bug fixes and improvements are routinely made. The [latest ZuluSCSI firmware release](https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases) is available via GitHub.
 
 ### <a id="introduction-history"></a> ZuluSCSI History & Lineage
 
