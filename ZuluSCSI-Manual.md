@@ -182,11 +182,11 @@ The full-size RP2040 and compact versions of ZuluSCSI have unpopulated footprint
 
 ### <a id="connectors-usb-port"></a> USB Port
 
-ZuluSCSI Blaster is equipped with a USB-C port.
+ZuluSCSI Blaster, Wide/Wide SCA, and later revisions of ZuluSCSI RP2040 Compact are equipped with a USB-C port, which can be used for [slow-speed data transfer via the USB Mass Storage functionality](https://github.com/ZuluSCSI/ZuluSCSI-firmware/wiki/USB-Mass-Storage), when the ZuluSCSI is not being used as a storage device. Simultaneous access is intentionally not supported, for reasons related to data integrity.
 
 All ZuluSCSI RP2040 and ZuluSCSI V1.x boards have a Micro-USB Type-B port. This can be used to supply +5V power to the ZuluSCSI if the host machine does not provide termination power. It is safe (but unnecessary) to supply +5V power through this connector while the ZuluSCSI is receiving power from another source.
 
-In addition, the USB port can be used as an alternate method to flash the ZuluSCSI with updated firmware. See the [firmware repository](https://github.com/ZuluSCSI/ZuluSCSI-firmware) for details.
+In addition, the USB port can be used as an alternate/fallback method to flash the ZuluSCSI with updated firmware. See the [firmware repository](https://github.com/ZuluSCSI/ZuluSCSI-firmware) for details.
 
 In addition to power and firmware updates, ZuluSCSI Blaster and RP2040 have support for USB serial emulation, allowing you to view the output of the zululog file in real time. This is particularly useful in initiator mode, as it allows you to view the status and progress of a drive imaging operation.
 
