@@ -47,6 +47,7 @@ No SD Card:
 ![NoSD](https://github.com/user-attachments/assets/74093786-3021-4326-9456-5deb02988ba8)
 
 Non-Browsable warning:
+
 ![WarningBrowseNotSupported](https://github.com/user-attachments/assets/44d20b3b-ed2c-4eef-97df-f4988597d87d)
 
 
