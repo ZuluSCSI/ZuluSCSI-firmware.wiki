@@ -1,12 +1,16 @@
-NOTE: [ZuluSCSI Blaster](https://shop.rabbitholecomputing.com/blogs/news/zuluscsi-blaster) supports 20MB/sec Ultra SCSI by default, without any additional configuration parameters. The following settings are only necessary if you are using a **ZuluSCSI RP2040** or **ZuluSCSI Pico**.
+Ultra SCSI is enabled by default with both [ZuluSCSI Wide](https://shop.rabbitholecomputing.com/blogs/news/zuluscsi-wide-33mb-sec-wide-scsi-emulator). and [ZuluSCSI Blaster](https://shop.rabbitholecomputing.com/blogs/news/zuluscsi-blaster). No configuration via ini file is required, only a single image file, such as `HD0.img` or `CD1.img`
 
-# How to enable Ultra SCSI support on ZuluSCSI RP2040/Pico
+The following settings are only necessary if you are using a **ZuluSCSI RP2040** or **ZuluSCSI Pico**.
 
-As of firmware revision v2024.12.03, there is _preliminary/beta-grade_ support for synchronous transfer rates above 10MB/second. Your SCSI controller must support this. **All classic 68K and PowerPC Macintosh computers do not contain a built-in SCSI controller that is capable of supporting SCSI at speeds of above 10 megabytes per second.**
+# Enabling Ultra SCSI support on ZuluSCSI RP2040/Pico
 
-In order to achieve this, a ZuluSCSI RP2040 or ZuluSCSI Pico is **required**. ZuluSCSI V1.x hardware is not capable of supporting these extended transfer modes at this time.
+As of firmware revision v2024.12.03, there is support for synchronous transfer rates above 10MB/second. Your SCSI controller must support this. **All classic 68K and PowerPC Macintosh computers do not contain a built-in SCSI controller that is capable of supporting SCSI at speeds of above 10 megabytes per second.**
 
-To enable support for 20MHz Ultra SCSI, two parameters must be set in a zuluscsi.ini file, which must be present in the root directory of the SD card:
+In order to achieve this, a ZuluSCSI RP2040 or ZuluSCSI Pico is **required**. 
+
+ZuluSCSI V1.x hardware is not capable of supporting these extended transfer modes.
+
+To enable support for 20MHz Ultra SCSI on ZuluSCSI RP2040/Pico1, two parameters must be set in a zuluscsi.ini file, which must be present in the root directory of the SD card:
 
 ```
 [SCSI]
@@ -14,7 +18,7 @@ SpeedGrade=TurboMax
 MaxSyncSpeed=20
 ```
 
-With a ZuluSCSI RP2040 or Pico, the first parameter instructs the firmware to overclock the RP2040 to 250MHz, from the default clock rate of 133MHz. No active or passive cooling is needed in our testing.
+The first parameter instructs the firmware to overclock the RP2040 to 250MHz, from the default clock rate of 133MHz. No active or passive cooling is needed when overclocking.
 
 ## Performance 
 
