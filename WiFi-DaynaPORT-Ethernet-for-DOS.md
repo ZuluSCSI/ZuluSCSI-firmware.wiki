@@ -9,7 +9,7 @@ This document covers requirements for use of the DaynaPORT SCSI Ethernet driver 
 * A PC running MS-DOS, IBM PC-DOS, or FreeDOS
 * A SCSI controller with an ASPI driver loaded in CONFIG.SYS. This is a hard requirement. SCSI controllers that lack an ASPI layer are not supported. All Adaptec SCSI controllers (ISA/EISA/MCA/PCI) include an ASPI driver, as well as most Future Domain ISA/EISA/MCA/PCI SCSI controllers.
 * [ZuluSCSI: Firmware v2026.06.12](https://github.com/ZuluSCSI/ZuluSCSI-firmware/releases/tag/v2026.06.12) or later
-* [DaynaPORT packet driver for DOS](https://github.com/mbbrutman/daynaport-dos-packet-driver/releases/tag/v0.7.1) or later
+* DaynaPORT [packet driver for DOS v0.7.1](https://github.com/mbbrutman/daynaport-dos-packet-driver/releases/tag/v0.7.1) or later
 
 ## Expected Performance
 
