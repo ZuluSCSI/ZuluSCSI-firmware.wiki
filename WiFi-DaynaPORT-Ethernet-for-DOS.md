@@ -13,7 +13,8 @@ This document covers requirements for use of the DaynaPORT SCSI Ethernet driver 
 
 ## Expected Performance
 
-TCP throughput in a best-case scenario, with a relatively fast machine, can read ~120 kilobytes/sec, but on slower machines, you should expect to see much lower throughputs, usually less than dial-up speed (40-50 kilobytes/sec)
+Speed on a Pentium 133 is over 800KB/sec using a PCI SCSI card.  
+On a 486DX-66 with an Adaptec 1542 ISA card, it is around 400KB/sec, and on a 486 with an 8 bit Future Domain card it is approximately 200KB/sec. 
 
 ### Configuration
 
